@@ -45,9 +45,16 @@ window.SITE_DATA = {
 
   publications: [
     {
+      title: "A Two-Stage Agentic Framework for Explainable Deepfake Detection in the 2026 ACM Multimedia TRIDENT Image Track",
+      authors: "Tai-Ming Huang, Yu Zhu, Tzu-Heng Peng, Yan-Tsung Peng, Kailung Hua, Wen-Huang Cheng, Junichi Yamagishi, Jun-Cheng Chen ",
+      venue: "ACM MM 2026",
+      image: "asset/image/TwoStageAgentic.png",
+      links: []
+    },
+    {
       title: "Adapt2Hide: Leveraging Off-the-shelf Autoencoder for Reversible Visual Processing",
       authors: "Ernie Chu, I-Sheng Fang, Tai-Ming Huang, Pin-Yen Chiu, Vishal M. Patel, Jun-Cheng Chen",
-      venue: "ICIP 2026",
+      venue: "ICIP 2026 · Oral",
       image: "asset/image/Adapt2Hide.png",
       links: []
     },
