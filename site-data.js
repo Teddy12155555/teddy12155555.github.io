@@ -45,6 +45,13 @@ window.SITE_DATA = {
 
   publications: [
     {
+      title: "Spatial Head-guided Contrastive Decoding for Hallucination Mitigation in Large Vision-Language Models",
+      authors: "Wan-Yu Huang, Tai-Ming Huang, Ka-Lung Hua, Jun-Cheng Chen ",
+      venue: "ACCV 2026",
+      image: "asset/image/SHCD.png",
+      links: []
+    },
+    {
       title: "A Two-Stage Agentic Framework for Explainable Deepfake Detection in the 2026 ACM Multimedia TRIDENT Image Track",
       authors: "Tai-Ming Huang, Yu Zhu, Tzu-Heng Peng, Yan-Tsung Peng, Kailung Hua, Wen-Huang Cheng, Junichi Yamagishi, Jun-Cheng Chen ",
       venue: "ACM MM 2026",
@@ -54,9 +61,11 @@ window.SITE_DATA = {
     {
       title: "Adapt2Hide: Leveraging Off-the-shelf Autoencoder for Reversible Visual Processing",
       authors: "Ernie Chu, I-Sheng Fang, Tai-Ming Huang, Pin-Yen Chiu, Vishal M. Patel, Jun-Cheng Chen",
-      venue: "ICIP 2026 · Oral",
+      venue: "ICIP 2026 · Spotlight",
       image: "asset/image/Adapt2Hide.png",
-      links: []
+      links: [
+        { label: "Project page", url: "https://aiiu-lab.github.io/Adapt2Hide/" }
+      ]
     },
     {
       title: "DE-Seg: A Dual-Teacher and Edge-Guided Framework for Semi-Supervised Medical Image Segmentation",
