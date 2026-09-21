@@ -27,8 +27,10 @@
     <nav class="navbar navbar-light fixed-top site-nav" aria-label="Primary navigation">
       <a class="navbar-brand" href="#top" aria-label="Tai-Ming Teddy Huang home">Tai-Ming (Teddy) Huang</a>
       <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
         <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
         <li class="nav-item"><a class="nav-link" href="#research">Publications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
       </ul>
     </nav>
   </header>
@@ -55,12 +57,16 @@
               <a class="icon-link" href="https://scholar.google.com/citations?hl=zh-TW&amp;user=UpFMaHQAAAAJ" aria-label="Google Scholar">
                 <i class="fas fa-graduation-cap" aria-hidden="true"></i>
               </a>
+              <a class="cv-link" href="asset/docs/Tai-Ming-Huang-CV.pdf" download="Tai-Ming-Huang-CV.pdf" aria-label="Download Tai-Ming Huang's CV (PDF)">
+                <i class="far fa-file-pdf" aria-hidden="true"></i>
+                <span>CV</span>
+              </a>
             </div>
 
             <div class="intro-copy">
               <p>Hi there! Thanks for stopping by my homepage.</p>
               <p>
-                I am a 2nd-year Ph.D. student in Computer Science at
+                I am a Ph.D. student in Computer Science at
                 <a href="https://aimm.cmlab.csie.ntu.edu.tw/">CM Lab (AIMM Group)</a>,
                 <a href="https://www.ntu.edu.tw/">National Taiwan University</a>, advised by Prof.
                 <a href="https://www.csie.ntu.edu.tw/~wenhuang/">Wen-Huang Cheng</a>. Concurrently, I am a Research Assistant at
@@ -89,6 +95,15 @@
       </div>
     </section>
 
+    <section class="content-section" id="experience" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <p class="section-meta">Research &amp; internships</p>
+      </div>
+      <ol class="experience-list" id="experience-list"></ol>
+      <noscript><p class="noscript-note">Enable JavaScript to view experience, or <a href="asset/docs/Tai-Ming-Huang-CV.pdf">read my CV</a>.</p></noscript>
+    </section>
+
     <section class="content-section" id="highlights">
       <div class="section-heading">
         <h2>Recent highlights</h2>
@@ -100,11 +115,25 @@
 
     <section class="content-section" id="research">
       <div class="section-heading">
-        <h2>Selected publications</h2>
-        <p class="section-meta"><span id="publication-count">0</span> publications</p>
+        <h2>Publications</h2>
+        <p class="section-meta" role="status" aria-atomic="true"><span id="publication-count">0</span> publications</p>
       </div>
-      <ul class="publications-list" id="publications-list" aria-live="polite"></ul>
-      <noscript><p class="noscript-note">Enable JavaScript to view selected publications.</p></noscript>
+      <div class="publication-filters" id="publication-filters" hidden>
+        <span class="filter-label" id="publication-tags-label">Tags</span>
+        <div class="filter-options" id="publication-filter-options" role="group" aria-labelledby="publication-tags-label" aria-describedby="publication-filter-hint"></div>
+        <p class="filter-hint" id="publication-filter-hint">Select one or more tags to see papers matching any selected topic.</p>
+      </div>
+      <ul class="publications-list" id="publications-list"></ul>
+      <noscript><p class="noscript-note">Enable JavaScript to view publications.</p></noscript>
+    </section>
+
+    <section class="content-section" id="awards" aria-labelledby="awards-heading">
+      <div class="section-heading">
+        <h2 id="awards-heading">Awards</h2>
+        <p class="section-meta"><span id="award-count">0</span> honors</p>
+      </div>
+      <ul class="awards-list" id="awards-list"></ul>
+      <noscript><p class="noscript-note">Enable JavaScript to view awards, or <a href="asset/docs/Tai-Ming-Huang-CV.pdf">read my CV</a>.</p></noscript>
     </section>
   </main>
 
