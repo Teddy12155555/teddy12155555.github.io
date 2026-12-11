@@ -32,6 +32,7 @@ window.SITE_DATA = {
   ],
 
   awards: [
+    { year: "2026", title: "Taiwan–France Joint Research Workshop on Cybersecurity & AI", result: "Best Student Paper Award" },
     { year: "2026", title: "ACM MM TRIDENT Grand Challenge", result: "1st place" },
     { year: "2026", title: "Qualcomm × IEEE Low Power Computer Vision Challenge", result: "5th place" },
     { year: "2026", title: "LINE Fresh Campus Competition 2025", result: "1st of 228" },
